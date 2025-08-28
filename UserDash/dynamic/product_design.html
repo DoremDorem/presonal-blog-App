@@ -1,0 +1,95 @@
+<div class="navbar shadow p-3">
+    <i class="fa-solid fa-bars" id="menu-btn" style="cursor:pointer;"></i>
+</div>
+ <div class="row mt-5 profile-box animate__animated animate__fadeInDown">
+    <div class="col-sm-2"></div>
+    <div class="col-sm-2"></div>
+ </div>
+ <div class="container animate__animated animate__fadeInDown">
+    <div class="row">
+      <div class="col-md-1"></div>
+      <div class="col-md-10 shadow-lg bg-white p-3">
+        <h1 class="shadow p-1 bg-warning text-center text-bold text-white">Add Product</h1>
+            <form class="product-form">
+                <div class="row">
+                <div class="col-md-4 mb-3">
+                    <select class="form-select">
+                         <option>--select cateogry--</option>
+                       
+                    </select>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <select class="form-select">
+                        <option>--select Blog--</option>
+                        
+                   </select>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <input type="file" class="form-control">
+                </div>
+            </div>
+            maxlength<span> 5000</span>/<span id="count-text">0</span>
+            <textarea class="form-control mb-3" col="10" rows="9" placeholder="Description" maxlength="500"></textarea>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <input type="number" placeholder="Quantity" class="form-control">
+                </div>
+                <div class="col-md-6">
+                    <input type="number" placeholder="Amount" class="form-control">
+                </div>
+            </div>
+            <div class="row mx-5 text-center text-white">
+                <div class="col-md-2 mx-4 p-2 bg-info">
+                    <input type="file" class="form-control">
+                    
+                </div>
+                <div class="col-md-2 mx-2 p-2 bg-info">
+                    <input type="file" class="form-control">
+                </div>
+                <div class="col-md-2 mx-2 p-2 bg-info">
+                    <input type="file" class="form-control">
+                </div>
+                <div class="col-md-2 mx-2 p-2 bg-info">
+                    <input type="file" class="form-control">
+                </div>
+                <div class="col-md-2 mx-2 p-2 bg-info">
+                    <input type="file" class="form-control">
+                </div>
+            </div>
+               <div class="float-end">
+                <button class="btn btn-info text-white text-bold  mt-3"><i class="fa fa-save"></i>Save</button>
+                <button class="btn btn-warning text-white text-bold mt-3" disabled type="button"><i class="fa fa-edit"></i>Update</button>
+               </div>
+            </form>
+      </div>
+      <div class="col-md-1"></div>
+    </div>
+    <div class="row mb-4">
+        <div class="col-md-1"></div>
+        <div class="col-md-10 bg-light shadow table-responsive">
+            <table class="table table-bordered mt-3 table-hover table-striped">
+                <thead>
+                    <tr class="text-nowrap">
+                        <th>Sr</th>
+                        <th>Cateogry</th>
+                        <th>Brand</th>
+                        <th>Description</th>
+                        <th>Product Image</th>
+                        <th>Thumb</th>
+                        <th>Quantity Icon</th>
+                        <th>Plus</th>
+                        <th>Minus</th>
+                        <th>Top</th>
+                        <th>Amount</th>
+                        <th>Quantity</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody class="productList">
+                   
+                </tbody>
+            </table>
+        </div>
+        <div class="col-md-1"></div>
+    </div>
+ </div>
